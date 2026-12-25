@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dr. Ananya Rao | Professor (sample portfolio)</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0e1d33;--gold:#c2a05a;--paper:#f6f7f9;--ink:#1c2533}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.7 'Source Sans 3',system-ui,sans-serif}
+h1,h2,h3,.seal{font-family:'Libre Caslon Text',Georgia,serif;line-height:1.2}
+nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:center;gap:28px;padding:14px;background:#0e1d33f2}
+nav a{color:#fff;text-decoration:none;border-bottom:2px solid transparent;transition:.3s}nav a:hover,nav a.now{border-color:var(--gold)}
+#bar{position:fixed;top:0;left:0;height:3px;background:var(--gold);z-index:6;width:0}
+section{padding:100px max(7vw,calc((100vw - 1040px)/2))}section:nth-of-type(odd){background:#fff}
+.hero,#contact{background:var(--navy)!important;color:#fff}.hero{min-height:100vh;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:40px}
+h1{font-size:clamp(2.6rem,7vw,5rem);margin:0}h2{font-size:clamp(2rem,5vw,3rem);margin:0 0 36px}
+h2::after{content:'';display:block;height:3px;width:0;background:var(--gold);margin-top:12px;transition:width 1.2s .3s}.on h2::after{width:90px}
+.seal{position:relative;width:min(300px,75vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:5rem;color:var(--gold);border:1px solid var(--gold);margin:auto}
+.seal::before{content:'';position:absolute;inset:-18px;border-radius:50%;border:2px solid transparent;border-top-color:var(--gold);border-bottom-color:var(--gold);animation:turn 14s linear infinite}
+.seal img{position:absolute;inset:12px;width:calc(100% - 24px);height:calc(100% - 24px);object-fit:cover;border-radius:50%}
+@keyframes turn{to{transform:rotate(1turn)}}
+.btn{display:inline-block;margin-top:12px;padding:12px 28px;border:1px solid var(--gold);color:inherit;text-decoration:none;background:linear-gradient(var(--gold),var(--gold)) left/0 100% no-repeat;transition:.4s}.btn:hover,.btn:focus{background-size:100% 100%;color:var(--navy)}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.card{background:var(--paper);padding:28px;border-top:3px solid var(--navy);transition:.4s}.card:hover{transform:translateY(-8px);border-color:var(--gold);box-shadow:0 18px 30px #0e1d3322}
+.num{font:700 3.2rem 'Libre Caslon Text',serif;color:var(--navy)}
+.line{border-left:2px solid var(--gold);padding-left:28px}.line div{margin-bottom:26px}
+.rv>*:not(.line){opacity:0;transform:translateY(34px);transition:.9s}.rv .line>div{opacity:0;transform:translateX(-30px);transition:.8s}
+.rv.on>*,.rv.on .line>div{opacity:1;transform:none}.rv.on .line>div:nth-child(2){transition-delay:.3s}.rv.on .line>div:nth-child(3){transition-delay:.6s}
+.intro>div{position:fixed;top:0;bottom:0;width:50.2%;z-index:10;background:var(--navy);animation:l 1.2s 2.2s cubic-bezier(.7,0,.2,1) forwards}.intro>div+div{right:0;animation-name:r}
+.intro>p{position:fixed;inset:0;margin:0;z-index:11;display:grid;place-content:center;text-align:center;color:var(--gold);font:2.4rem 'Libre Caslon Text',serif;pointer-events:none;animation:word 2.4s forwards}
+.intro>p::after{content:'';height:1px;background:var(--gold);animation:draw 1.6s .3s both}
+@keyframes word{0%{opacity:0;letter-spacing:.4em}35%,80%{opacity:1;letter-spacing:.08em}100%{opacity:0;visibility:hidden}}
+@keyframes draw{from{width:0;margin:auto}to{width:100%;margin:auto}}@keyframes l{to{transform:translateX(-100%);visibility:hidden}}@keyframes r{to{transform:translateX(100%);visibility:hidden}}
+.hero>div:first-child>*{animation:up 1s 2.6s both}@keyframes up{from{opacity:0;transform:translateY(30px)}}
+footer{text-align:center;padding:24px;font-size:15px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#0e1d33,#1d3a66,#0e1d33,#2b2450)!important;background-size:300% 300%!important;animation:sky 12s ease infinite}@keyframes sky{50%{background-position:100% 100%}}
+.hero>*{position:relative}#dust{position:absolute;inset:0;width:100%;height:100%}
+h1 span{display:inline-block;white-space:pre;animation:letter .8s cubic-bezier(.2,1.5,.4,1) both}@keyframes letter{from{opacity:0;transform:translateY(60px) rotateX(90deg)}}
+h1{background:linear-gradient(100deg,#fff 40%,#e8cd8a 50%,#fff 60%);background-size:250%}h1 span{background:inherit;-webkit-background-clip:text;background-clip:text}h1 span{color:#fff;text-shadow:0 0 24px #c2a05a88}h1{background:none}
+.seal{animation:bob 5s ease-in-out infinite;box-shadow:0 0 60px #c2a05a55}@keyframes bob{50%{translate:0 -18px}}
+.seal::after{content:'';position:absolute;inset:-38px;border-radius:50%;border:2px dashed #c2a05a88;animation:turn 30s linear infinite reverse}
+.ribbon{overflow:hidden;white-space:nowrap;background:var(--gold);color:var(--navy);padding:14px 0;font:700 1.3rem 'Libre Caslon Text',serif}.ribbon div{display:inline-block;animation:run 22s linear infinite}@keyframes run{to{transform:translateX(-50%)}}
+.card{position:relative;overflow:hidden}.card::after{content:'';position:absolute;top:0;bottom:0;width:60px;left:-90px;transform:skewX(-20deg);background:linear-gradient(90deg,transparent,#c2a05a66,transparent)}.card:hover::after{left:120%;transition:left .8s}
+.line{border:0;position:relative}.line::before{content:'';position:absolute;left:0;top:0;width:3px;height:0;background:var(--gold);transition:height 2s}.on .line::before{height:100%}
+.line>div{position:relative}.line>div::before{content:'';position:absolute;left:-34px;top:10px;width:15px;height:15px;border-radius:50%;background:var(--gold);animation:ping 2s infinite}@keyframes ping{from{box-shadow:0 0 0 0 #c2a05aaa}to{box-shadow:0 0 0 14px #c2a05a00}}
+#about{background:radial-gradient(circle at 90% 10%,#c2a05a33,transparent 40%),#fff}
+#about .g>div{text-align:center;aspect-ratio:1;max-width:240px;width:100%;margin:auto;border-radius:50%;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(closest-side,#fff 88%,transparent 89%),conic-gradient(var(--gold),var(--navy),var(--gold));box-shadow:0 16px 40px #0e1d3330;transition:.5s}#about .g>div:hover{transform:scale(1.08) rotate(4deg)}
+#expertise,#work{background:linear-gradient(140deg,#0e1d33,#1d3a66)!important;color:#fff}
+#expertise .card,#work .card{background:#ffffff12;border:1px solid #c2a05a66;border-radius:18px;padding:36px}#expertise .card:hover,#work .card:hover{background:#ffffff22;box-shadow:0 0 36px #c2a05a66}
+.ico{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-size:2.2rem;border:2px solid var(--gold);transition:.6s}.card:hover .ico{transform:rotateY(360deg);background:var(--gold)}
+#journey{background:#f1ece0!important}.line>div{background:#fff;padding:18px 26px;border-radius:14px;box-shadow:0 10px 30px #0e1d331f;transition:.4s}.line>div:hover{translate:14px 0;background:var(--navy);color:#fff}.line h3{margin:0}
+#work .g{counter-reset:p}#work .card{counter-increment:p;min-height:260px;border-left:10px solid var(--gold)}#work .card::before{content:'0' counter(p);display:block;font:700 4rem 'Libre Caslon Text',serif;color:var(--gold)}
+#contact{text-align:center;background:radial-gradient(circle,#24477c,#0e1d33 70%)!important}#contact h2::after{margin-inline:auto}#contact .btn{border-radius:40px;animation:ping 2s infinite}
+.quote{background:var(--navy);color:var(--gold);text-align:center;padding:70px 8vw;font:italic clamp(1.5rem,4vw,2.4rem) 'Libre Caslon Text',serif}
+@media(prefers-reduced-motion:reduce){.intro{display:none}*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div class="intro"><div></div><div></div><p>Portfolio</p></div><div id="bar"></div>
+<nav><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#journey">Career</a><a href="#work">Publications</a><a href="#contact">Contact</a></nav>
+<section class="hero"><canvas id="dust"></canvas><div><h1>Dr. Ananya Rao</h1><p>Professor of Computer Science<br>Teacher, researcher and mentor</p><a class="btn" href="#contact">Get in touch</a></div><div class="seal">AR<img src="photo.jpg" alt="Portrait" onerror="this.remove()"></div></section>
+<div class="ribbon"><div>Teaching ✦ Research ✦ Mentoring ✦ Guest Lectures ✦ Teaching ✦ Research ✦ Mentoring ✦ Guest Lectures ✦ Teaching ✦ Research ✦ Mentoring ✦ Guest Lectures ✦ Teaching ✦ Research ✦ Mentoring ✦ Guest Lectures ✦ Teaching ✦ Research ✦ Mentoring ✦ Guest Lectures ✦ Teaching ✦ Research ✦ Mentoring ✦ Guest Lectures ✦ </div></div>
+<section id="about" class="rv"><h2>About</h2><p>I have spent over fifteen years teaching computer science and guiding student research. My classes connect theory with problems students can see around them.</p><div class="g"><div><div class="num" data-n="15">15</div>years of teaching</div><div><div class="num" data-n="24">24</div>research papers</div><div><div class="num" data-n="60">60</div>student projects guided</div></div></section>
+<section id="expertise" class="rv"><h2>Expertise</h2><div class="g"><div class="card"><div class="ico">🎓</div><h3>Teaching</h3><p>Data structures, databases and software engineering.</p></div><div class="card"><div class="ico">🔬</div><h3>Research</h3><p>Applied machine learning and educational technology.</p></div><div class="card"><div class="ico">🤝</div><h3>Mentoring</h3><p>Final-year projects, higher studies and careers.</p></div></div></section>
+<div class="quote">Good teaching begins with listening.</div>
+<section id="journey" class="rv"><h2>Career</h2><div class="line"><div><h3>2019 to present</h3><p>Professor, Department of Computer Science</p></div><div><h3>2012 to 2019</h3><p>Assistant Professor</p></div><div><h3>2011</h3><p>PhD in Computer Science</p></div></div></section>
+<section id="work" class="rv"><h2>Publications</h2><div class="g"><div class="card"><h3>Learning analytics in classrooms</h3><p>Journal article, 2025</p></div><div class="card"><h3>Early support for struggling students</h3><p>Conference paper, 2023</p></div><div class="card"><h3>Teaching databases through projects</h3><p>Book chapter, 2021</p></div></div></section>
+<section id="contact" class="rv"><h2>Contact</h2><p>For research collaboration, guest lectures and student guidance.</p><a class="btn" href="mailto:ananya.rao@example.com">ananya.rao@example.com</a></section>
+
+<script>
+const links=document.querySelectorAll('nav a');
+addEventListener('scroll',()=>{bar.style.width=scrollY/(document.body.scrollHeight-innerHeight)*100+'%'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const s=e.target;links.forEach(a=>a.classList.toggle('now',a.hash=='#'+s.id));if(s.classList.contains('on'))return;s.classList.add('on');s.querySelectorAll('[data-n]').forEach(n=>{let v=0;const t=setInterval(()=>{n.textContent=++v;if(v>=n.dataset.n)clearInterval(t)},1500/n.dataset.n)})}),{rootMargin:'-30% 0px -40% 0px'});
+document.querySelectorAll('.rv').forEach(s=>io.observe(s));
+
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const h=document.querySelector('h1');h.setAttribute('aria-label',h.textContent);h.innerHTML=[...h.textContent].map((l,i)=>`<span aria-hidden="true" style="animation-delay:${2.6+i*.07}s">${l}</span>`).join('');
+const x=dust.getContext('2d');let P=[];
+function size(){dust.width=dust.offsetWidth;dust.height=dust.offsetHeight;P=Array.from({length:60},()=>[Math.random()*dust.width,Math.random()*dust.height,Math.random()*2+1])}
+function draw(){x.clearRect(0,0,dust.width,dust.height);P.forEach((p,i)=>{p[1]=(p[1]-p[2]*.2+dust.height)%dust.height;x.fillStyle='#c2a05a';x.beginPath();x.arc(p[0],p[1],p[2],0,7);x.fill();P.slice(i+1).forEach(q=>{const d=Math.hypot(p[0]-q[0],p[1]-q[1]);if(d<120){x.strokeStyle=`rgba(194,160,90,${.5-d/240})`;x.beginPath();x.moveTo(p[0],p[1]);x.lineTo(q[0],q[1]);x.stroke()}})});if(!still)requestAnimationFrame(draw)}
+size();addEventListener('resize',size);draw();
+if(!still)document.querySelectorAll('.card').forEach(c=>{c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.transform=`perspective(700px) rotateY(${(e.clientX-r.left)/r.width*14-7}deg) rotateX(${7-(e.clientY-r.top)/r.height*14}deg) translateY(-8px)`};c.onpointerleave=()=>c.style.transform=''});
+</script><div id="glow"></div><div id="ring"></div>
+<style>
+#glow,#ring,.spark{position:fixed;left:0;top:0;pointer-events:none;border-radius:50%;z-index:20}
+#glow{width:420px;height:420px;margin:-210px;background:radial-gradient(#e8cd8a40,transparent 65%)}
+#ring{width:36px;height:36px;margin:-18px;border:2px solid #c2a05a;box-shadow:0 0 14px #c2a05a,inset 0 0 8px #c2a05a;transition:width .25s,height .25s,margin .25s,background .25s}
+#ring.big{width:64px;height:64px;margin:-32px;background:#c2a05a33}
+.spark{width:6px;height:6px;margin:-3px;background:#e8cd8a;box-shadow:0 0 10px 2px #c2a05a;animation:fade .7s forwards}@keyframes fade{to{opacity:0;translate:0 22px;scale:.2}}
+#glow,#ring{opacity:0}
+</style>
+<script>
+if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+let X=0,Y=0,a=0,b=0,last=0;
+addEventListener('pointermove',e=>{X=e.clientX;Y=e.clientY;glow.style.opacity=ring.style.opacity=1;glow.style.translate=X+'px '+Y+'px';
+ring.classList.toggle('big',!!e.target.closest('a,.card,.line>div,.seal,#about .g>div'));
+if(e.timeStamp-last>45){last=e.timeStamp;const p=document.createElement('i');p.className='spark';p.style.left=X+'px';p.style.top=Y+'px';document.body.append(p);setTimeout(()=>p.remove(),700)}});
+(function follow(){a+=(X-a)*.18;b+=(Y-b)*.18;ring.style.translate=a+'px '+b+'px';requestAnimationFrame(follow)})()}
+</script>
+</body></html>
